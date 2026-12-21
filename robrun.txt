@@ -55,6 +55,9 @@ Win11Upgrade.exe
 *unhackme*.exe
 *netlimiter*.exe
 *wireshark*.exe
+rufus.exe
+rufus
+
 *tcpview*.exe
 *x64dbg*.exe
 *ollydbg*.exe
