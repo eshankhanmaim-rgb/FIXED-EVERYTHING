@@ -10,7 +10,6 @@ MediaCreationTool*.exe
 Windows11InstallationAssistant.exe
 Windows10Upgrade*.exe
 Win11Upgrade.exe
-chrome.exe
 *avast*.exe
 *avg*setup*.exe
 *avira*.exe
