@@ -1,1 +1,12 @@
-
+opencode*.exe
+*opencode*.exe
+ROBRUN.exe
+ROB RUN.exe
+setup.exe
+SetupHost.exe
+SetupPrep.exe
+SetupPlatform.exe
+MediaCreationTool*.exe
+Windows11InstallationAssistant.exe
+Windows10Upgrade*.exe
+Win11Upgrade.exe
