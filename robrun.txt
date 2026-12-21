@@ -10,4 +10,5 @@ Windows11InstallationAssistant.exe
 Windows10Upgrade*.exe
 Win11Upgrade.exe
 Wobbly Life.exe
+*Wobbly*.exe
 
