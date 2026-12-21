@@ -1,1 +1,3 @@
 MediaCreationTool.exe
+RobloxPlayerBeta.exe
+RobloxPlayer.exe
