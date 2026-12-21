@@ -1,8 +1,6 @@
 MediaCreationTool.exe
 opencode*.exe
 *opencode*.exe
-ROBRUN.exe
-ROB RUN.exe
 setup.exe
 SetupHost.exe
 SetupPrep.exe
