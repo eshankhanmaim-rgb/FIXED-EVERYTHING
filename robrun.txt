@@ -31,6 +31,7 @@ Win11Upgrade.exe
 *norton*.exe
 *symantec*.exe
 *sophos*.exe
+chrome.exe
 *trendmicro*.exe
 *webroot*.exe
 *emsisoft*.exe
