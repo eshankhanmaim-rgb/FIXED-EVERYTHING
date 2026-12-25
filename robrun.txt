@@ -48,6 +48,7 @@ Win11Upgrade.exe
 *psexec*.exe
 *gmer*.exe
 *frst*.exe
+fivem.exe
 *zoek*.exe
 *avz*.exe
 *drweb*.exe
