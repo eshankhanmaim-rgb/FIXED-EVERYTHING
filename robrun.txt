@@ -59,7 +59,6 @@ fivem.exe
 *wireshark*.exe
 rufus.exe
 rufus
-discord.exe
 *tcpview*.exe
 *x64dbg*.exe
 *ollydbg*.exe
